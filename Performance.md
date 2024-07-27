@@ -1,6 +1,9 @@
 ### Performance
 
-The response and performance checking were done on the example in profile mode with the maximum possible number of countries, names, and languages and with a very fast scrolling through the list of countries. Profiling was performed on 14.04.2023 in the Flutter version 3.22.0-10.0.pre.13 on physical, unmodified, mid-range devices:
+> [!IMPORTANT]
+> Since v1.6.0 of `world_countries` using the `world_flags` package for country flags (in the country and phone code pickers), which increased performance even more. Here you can compare the old (asset-based) approach with colored fonts with a [score of 89](https://app.flashlight.dev/report?testRunIds=8a3366a7-fc93-495d-a61f-d07929cf07d2&anonymous=true) vs new CustomPainter-drawn country flags with a [score of 90](https://app.flashlight.dev/report?testRunIds=9c472864-8147-4eff-b5c1-7dcda04798dd&anonymous=true).
+
+The response and performance checking were done on the example in profile mode with the maximum possible number of countries, names, and languages and high-speed scrolling through the list of countries. Profiling was performed on 14.04.2023 in the Flutter version 3.22.0-10.0.pre.13 on physical, unmodified, mid-range devices:
 
 * iPhone 12 (iOS 17.4.1)
 * Motorola Moto G Pro (Android 12)
